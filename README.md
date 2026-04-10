@@ -67,7 +67,7 @@ This project forced me to understand `"use client"` vs server components, `useEf
 
 ```bash
 # Clone the repo
-git clone https://github.com/kaustubh010/portfolio.git
+git clone https://github.com/Goldy0012/Goldy-Choudhary-portfolio.git
 cd portfolio
 
 # Install dependencies
