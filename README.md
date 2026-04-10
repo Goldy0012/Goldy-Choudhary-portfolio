@@ -1,13 +1,13 @@
 # ⚡ Goldy's Portfolio — Personal Website
 
 > A pixel-art pong animation, a gold-on-black aesthetic, and a whole lot of curiosity.  
-> Built from scratch as a CS student at Arya College of Engineering & IT, Kukas.
+> Built from scratch as a EC student at Arya College of Engineering & IT, Kukas.
 
 ---
 
 ## 🖥️ Live Demo
 
-🔗 [https://goldy-choudhary.vercel.app](https://goldy-choudhary.vercel.app)
+🔗 
 
 ---
 
