@@ -7,7 +7,7 @@
 
 ## 🖥️ Live Demo
 
-🔗
+🔗 https://goldy-choudhary-personal-portfolio.vercel.app/
 
 ---
 
