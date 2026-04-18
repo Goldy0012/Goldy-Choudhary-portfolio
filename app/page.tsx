@@ -1,5 +1,6 @@
 import PromptingIsAllYouNeed from "../prompting"
 import { ProjectsSection } from "@/components/projects-section"
+import { ProjectsScroll } from "@/components/projects-scroll"
 import { ContactSection } from "@/components/contact-section"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
@@ -38,6 +39,13 @@ export default function Home() {
       <section id="projects" className="min-h-screen bg-black py-20 px-4 relative z-10">
         <div className="container mx-auto">
           <ProjectsSection />
+        </div>
+      </section>
+
+      {/* Projects Scroll Section */}
+      <section className="bg-black py-20 px-4 relative z-10 overflow-hidden">
+        <div className="container mx-auto">
+          <ProjectsScroll />
         </div>
       </section>
 
